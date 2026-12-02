@@ -1,0 +1,14 @@
+{
+  "note": "Thử nghiệm thu3: thêm lật ngang fliplr=0.5 vào cấu hình thu2 (30 ảnh thật + 100 ảnh synthetic) để đo tác động lên AP50 ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
